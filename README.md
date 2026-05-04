@@ -2,7 +2,7 @@
 
 Cell instance segmentation is the process of identifying and separating individual cells in microscopy images. Unlike semantic segmentation, which labels all cell pixels as one class, instance segmentation distinguishes each cell as a separate object. This is especially important in biomedical image analysis, where accurately counting, measuring, and tracking cells can support downstream tasks such as phenotype analysis, cell morphology study, and experimental quantification.
 
-This project explores cell instance segmentation using two popular approaches, **Cellpose** and **StarDist**, and also evaluates a **combined mask** strategy that merges both predictions to improve segmentation quality.
+After experimenting with a wide range of Machine Learning models, this project explores cell instance segmentation using two popular approaches, **Cellpose** and **StarDist**, and also evaluates a **combined mask** strategy that merges both predictions to improve segmentation quality.
 
 ---
 
